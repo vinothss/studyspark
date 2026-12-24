@@ -14,11 +14,12 @@ a{color:#5b3fd6}@media(prefers-color-scheme:dark){body{background:#151418;color:
 <ul>
 <li>Your child's progress, chats, names and settings are stored <b>only on your iPad or Mac</b>. We don't run a server for the app and receive nothing from it.</li>
 <li>The AI tutor uses <b>your own Anthropic API key</b>. To answer your child, the app sends the content of each tutoring request <b>directly from your device to Anthropic</b>, which runs the Claude AI model. Your child's <b>name is removed</b> first.</li>
+<li>Realistic pictures are <b>off</b> unless a parent turns them on with their own OpenAI key. Then a short description of each new picture goes to OpenAI, and nothing else.</li>
 <li>No ads, no analytics, no tracking, and nothing is sold or shared for marketing.</li>
 </ul>
 
 <h2>What stays on your device</h2>
-<p>Student first names, grade levels, progress, test dates, mistakes, reports, chat history, the parent PIN and your Anthropic API key are saved in the app's private storage on the iPad or Mac. They are included in your device's own backups (iCloud, Time Machine or a computer backup) if you use them. On a Mac you can also export a backup file yourself in Parent → Settings. You can delete a student or all data in Parent → Settings at any time, or delete the app.</p>
+<p>Student first names, grade levels, progress, test dates, mistakes, reports, chat history, the parent PIN, your Anthropic API key and, if you added one, your OpenAI API key are saved in the app's private storage on the iPad or Mac. They are included in your device's own backups (iCloud, Time Machine or a computer backup) if you use them. On a Mac you can also export a backup file yourself in Parent → Settings. You can delete a student or all data in Parent → Settings at any time, or delete the app.</p>
 
 <h2>What is sent to Anthropic</h2>
 <p>Only after a parent gives permission, and only when your child uses a tutoring feature, the app sends what that feature needs:</p>
@@ -31,6 +32,10 @@ a{color:#5b3fd6}@media(prefers-color-scheme:dark){body{background:#151418;color:
 <p>This goes straight to Anthropic, PBC using your API key. It is processed under the terms of your Anthropic account. Anthropic's commercial terms don't allow it to train its models on this data by default, and it keeps the data only for a limited period for safety and abuse monitoring. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. The cost of these requests is billed to your Anthropic account. On iPad, the monthly limit you set in Parent → Settings stops the tutor when it's reached.</p>
 <p>The tutor will not work until a parent gives permission. A parent can withdraw it in Parent → Settings, which stops all AI requests.</p>
 
+<h2>What is sent to OpenAI (only if you turn on realistic pictures)</h2>
+<p>A parent can add their own OpenAI API key in Parent → Settings to get realistic pictures of things like the human body, animals and landscapes. When a lesson needs a new picture, the app sends OpenAI a <b>short description of the picture</b>, such as "the human digestive system seen from the front". The description is written by the AI tutor from the lesson's topic. Your child's name, messages, photos, answers and progress are not sent to OpenAI. The finished picture is checked by Anthropic's Claude and saved on your device.</p>
+<p>These requests go straight from your device to OpenAI using your key, are processed under the terms of your OpenAI account, and are billed to it. See <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a>. Turning realistic pictures off removes the key and stops these requests.</p>
+
 <h2>Voice (Mac)</h2>
 <p>On a Mac, your child can answer by talking. Speech is turned into text <b>on the Mac</b> by Apple's on-device speech recognition; audio is never recorded or sent anywhere. Only the resulting text is sent to Anthropic, like typed messages.</p>
 
@@ -42,5 +47,5 @@ a{color:#5b3fd6}@media(prefers-color-scheme:dark){body{background:#151418;color:
 
 <h2>Changes</h2>
 <p>If we change what is shared, we will update this page and ask a parent for permission again in the app.</p>
-<p class="muted" style="margin-top:40px">Last updated December 12, 2026. Questions: <a href="mailto:studyspark4app@gmail.com">studyspark4app@gmail.com</a></p>
+<p class="muted" style="margin-top:40px">Last updated December 24, 2026. Questions: <a href="mailto:studyspark4app@gmail.com">studyspark4app@gmail.com</a></p>
 </body></html>
